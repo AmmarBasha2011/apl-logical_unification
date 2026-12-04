@@ -1,0 +1,20 @@
+{
+  "name": "logical_unification",
+  "package": "logical-unification",
+  "version": "1.0.0",
+  "title": "مكتبة logical_unification — مكتبة unification للغة APL للغة APL",
+  "description": "مكتبة unification للغة APL. كلمات عربية للغة APL تلف حزمة unification.",
+  "entry": "logical_unification_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "logical-unification"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "logical_unification"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-logical_unification"
+}
